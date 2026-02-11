@@ -1,0 +1,8 @@
+standard: 64.71% en 257.9s
+standard: 47.35% en 140.8s
+standard: 10.69% en 44.3s
+perforated_mock,8.43,43.2
+standard_baseline,34.61,88.2
+perforated_real,34.12,97.6
+standard_baseline,63.14,250.0
+perforated_real,64.12,411.8

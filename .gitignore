@@ -1,0 +1,20 @@
+# --- Sécurité  ---
+.env
+token.yaml
+
+# --- Environnement local  ---
+venv/
+env/
+
+# --- Fichiers temporaires Python ---
+__pycache__/
+*.pyc
+
+# --- Données  ---
+data/
+models/
+*.pth
+
+# --- Système d'exploitation ---
+.DS_Store
+Thumbs.db__pycache__/
